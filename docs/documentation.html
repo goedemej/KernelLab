@@ -2,35 +2,98 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>KernelLab Documentation</title>
 
 <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
 body{
     background:#111;
     color:white;
     font-family:Segoe UI,Arial,sans-serif;
+    line-height:1.6;
+}
+
+header{
+    background:#000;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4DA3FF;
+}
+
+.active{
+    color:#4DA3FF;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    color:#4DA3FF;
+    font-size:48px;
+}
+
+.subtitle{
+    color:#cccccc;
+    font-size:20px;
+    margin-top:15px;
+}
+
+.section{
     max-width:1200px;
     margin:auto;
-    padding:40px;
-}
-
-a{
-    color:#4DA3FF;
-    text-decoration:none;
-}
-
-h1,h2{
-    color:#4DA3FF;
+    padding:40px 30px;
 }
 
 .card{
     background:#1A1A1A;
-    padding:20px;
-    margin-bottom:20px;
+    padding:25px;
     border-radius:10px;
+    margin-bottom:25px;
+}
+
+.card h2{
+    color:#4DA3FF;
+    margin-bottom:15px;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:40px;
+    margin-top:40px;
+    color:#888;
+}
+
+footer em{
+    color:#4DA3FF;
 }
 
 </style>
@@ -39,64 +102,197 @@ h1,h2{
 
 <body>
 
-<p><a href="index.html">← Home</a></p>
+<header>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="curriculum.html">Curriculum</a>
+
+<a href="studies.html">Studies</a>
+
+<span class="active">Documentation</span>
+
+<a href="roadmap.html">Roadmap</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
 
 <h1>Documentation</h1>
 
-<p>
-The KernelLab documentation provides the foundation for understanding
-the platform, curriculum, studies and development process.
+<p class="subtitle">
+
+The documentation foundation of KernelLab.
+
 </p>
 
+</section>
+
+<section class="section">
+
 <div class="card">
+
 <h2>Introduction Guide</h2>
-<p>Overview of KernelLab, educational goals and philosophy.</p>
+
+<p>
+
+Provides an overview of KernelLab, its purpose, educational philosophy,
+curriculum structure and learning objectives.
+
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Installation Guide</h2>
-<p>Environment setup and installation instructions.</p>
+
+<p>
+
+Describes the software requirements, installation process, solution
+structure and environment setup required to execute KernelLab studies.
+
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Student Manual</h2>
-<p>Curriculum overview and study expectations.</p>
+
+<p>
+
+Introduces the curriculum, learning process, recommended study progression
+and student expectations.
+
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Study Guide</h2>
-<p>How to execute studies and analyze KernelTrace output.</p>
+
+<p>
+
+Explains how studies should be performed, how source code should be
+analyzed and how KernelTrace output should be interpreted.
+
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Developer Guide</h2>
-<p>Creating studies, tasks and educational content.</p>
+
+<p>
+
+Provides guidance for extending KernelLab, creating new studies and
+developing educational content.
+
+</p>
+
 </div>
 
 <div class="card">
+
 <h2>Instructor Guide</h2>
-<p>Classroom delivery, lab exercises and assessment guidance.</p>
+
+<p>
+
+Provides recommendations for classroom delivery, assessments,
+laboratory exercises and curriculum management.
+
+</p>
+
 </div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
 
 <h2>Learning Model</h2>
 
 <p>
 
 Observe<br>
+↓<br>
 Analyze<br>
+↓<br>
 Understand<br>
+↓<br>
 Improve
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>Relationship to the Curriculum</h2>
+
+<p>
+
+Documentation explains the concepts.
 
 </p>
 
 <p>
 
-<i>
-If you can explain the trace, you understand the system.
-</i>
+Modules organize the curriculum.
 
 </p>
+
+<p>
+
+Studies provide the experiments.
+
+</p>
+
+<p>
+
+References provide technical explanations.
+
+</p>
+
+<p>
+
+Source code implements the system.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+KernelLab v1.0
+
+<br><br>
+
+<em>
+
+If you can explain the trace, you understand the system.
+
+</em>
+
+</footer>
 
 </body>
 
 </html>
+
