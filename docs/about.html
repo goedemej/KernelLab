@@ -10,36 +10,91 @@
 
 <style>
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
 body{
     background:#111;
     color:white;
     font-family:Segoe UI,Arial,sans-serif;
+    line-height:1.6;
+}
+
+header{
+    background:#000;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4DA3FF;
+}
+
+.active{
+    color:#4DA3FF;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    color:#4DA3FF;
+    font-size:48px;
+}
+
+.quote{
+    margin-top:20px;
+    font-size:28px;
+    color:#4DA3FF;
+    font-style:italic;
+}
+
+.section{
     max-width:1200px;
     margin:auto;
-    padding:40px;
-}
-
-a{
-    color:#4DA3FF;
-    text-decoration:none;
-}
-
-h1,h2{
-    color:#4DA3FF;
+    padding:40px 30px;
 }
 
 .panel{
     background:#1A1A1A;
-    padding:25px;
     border-radius:10px;
+    padding:25px;
     margin-bottom:25px;
 }
 
-.quote{
+.panel h2{
     color:#4DA3FF;
-    font-size:24px;
+    margin-bottom:15px;
+}
+
+footer{
+    background:#000;
     text-align:center;
-    font-style:italic;
+    padding:40px;
+    margin-top:40px;
+    color:#888;
+}
+
+footer em{
+    color:#4DA3FF;
 }
 
 </style>
@@ -48,16 +103,39 @@ h1,h2{
 
 <body>
 
-<p><a href="index.html">← Home</a></p>
+<header>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<span class="active">About</span>
+
+<a href="curriculum.html">Curriculum</a>
+
+<a href="studies.html">Studies</a>
+
+<a href="documentation.html">Documentation</a>
+
+<a href="roadmap.html">Roadmap</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
 
 <h1>About KernelLab</h1>
 
 <p class="quote">
 
-"If you can explain the trace,
-you understand the system."
+"If you can explain the trace, you understand the system."
 
 </p>
+
+</section>
+
+<section class="section">
 
 <div class="panel">
 
@@ -65,10 +143,12 @@ you understand the system."
 
 <p>
 
-Many operating systems courses focus on theory, diagrams and concepts.
+Many operating systems courses focus on concepts, diagrams and theory.
 
-KernelLab was created to connect those concepts to observable system
-behaviour through source code, execution traces and guided experiments.
+KernelLab was created to connect those concepts to observable behaviour through
+source code, execution traces, guided studies and experimentation.
+
+Students learn by observing what the system does and explaining why it does it.
 
 </p>
 
@@ -87,8 +167,11 @@ KernelLab follows a simple learning model:
 <p>
 
 Observe<br>
+↓<br>
 Analyze<br>
+↓<br>
 Understand<br>
+↓<br>
 Improve
 
 </p>
@@ -102,10 +185,16 @@ Improve
 <ul>
 
 <li>Trace-driven learning</li>
+
 <li>Executable studies</li>
-<li>Complete source code access</li>
-<li>Progressive curriculum</li>
+
+<li>Source code exploration</li>
+
 <li>KernelTrace diagnostics</li>
+
+<li>Progressive curriculum design</li>
+
+<li>Learning through experimentation</li>
 
 </ul>
 
@@ -117,13 +206,13 @@ Improve
 
 <p>
 
-KernelLab v1.0 introduces:
+KernelLab v1.0 includes:
 
 </p>
 
 <ul>
 
-<li>20 Studies</li>
+<li>20 Guided Studies</li>
 
 <li>Fundamentals</li>
 
@@ -133,13 +222,11 @@ KernelLab v1.0 introduces:
 
 <li>Synchronization</li>
 
+<li>Reference Documentation</li>
+
+<li>KernelTrace Integration</li>
+
 </ul>
-
-<p>
-
-Together these modules establish the foundation of the KernelLab curriculum.
-
-</p>
 
 </div>
 
@@ -156,13 +243,32 @@ Future curriculum modules expand the platform with:
 <ul>
 
 <li>Services</li>
+
 <li>Architecture</li>
+
 <li>Diagnostics</li>
+
 <li>Capstone Labs</li>
 
 </ul>
 
 </div>
+
+</section>
+
+<footer>
+
+KernelLab v1.0
+
+<br><br>
+
+<em>
+
+If you can explain the trace, you understand the system.
+
+</em>
+
+</footer>
 
 </body>
 
