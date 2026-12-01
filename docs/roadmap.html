@@ -10,29 +10,77 @@
 
 <style>
 
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
 body{
     background:#111;
     color:white;
     font-family:Segoe UI,Arial,sans-serif;
+    line-height:1.6;
+}
+
+header{
+    background:#000;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4DA3FF;
+}
+
+.active{
+    color:#4DA3FF;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    color:#4DA3FF;
+    font-size:48px;
+}
+
+.subtitle{
+    color:#cccccc;
+    font-size:20px;
+    margin-top:15px;
+}
+
+.section{
     max-width:1200px;
     margin:auto;
-    padding:40px;
-}
-
-a{
-    color:#4DA3FF;
-    text-decoration:none;
-}
-
-h1,h2{
-    color:#4DA3FF;
+    padding:40px 30px;
 }
 
 .phase{
     background:#1A1A1A;
     padding:25px;
-    margin-bottom:25px;
     border-radius:10px;
+    margin-bottom:25px;
+}
+
+.phase h2{
+    margin-bottom:15px;
 }
 
 .done{
@@ -43,100 +91,168 @@ h1,h2{
     color:#FFD166;
 }
 
+footer{
+    background:#000;
+    text-align:center;
+    padding:40px;
+    margin-top:40px;
+    color:#888;
+}
+
+footer em{
+    color:#4DA3FF;
+}
+
 </style>
 
 </head>
 
 <body>
 
-<p><a href="index.html">← Home</a></p>
+<header>
 
-<h1>KernelLab Roadmap</h1>
+<nav>
 
-<p>
-KernelLab is developed as a progressive operating systems curriculum.
-Version 1.0 establishes the foundations of task execution,
-scheduling, communication and synchronization.
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="curriculum.html">Curriculum</a>
+
+<a href="studies.html">Studies</a>
+
+<a href="documentation.html">Documentation</a>
+
+<span class="active">Roadmap</span>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Roadmap</h1>
+
+<p class="subtitle">
+
+The future direction of the KernelLab curriculum.
+
 </p>
+
+</section>
+
+<section class="section">
 
 <div class="phase">
 
 <h2 class="done">✓ Version 1.0</h2>
 
 <p>
-Completed curriculum foundation.
+
+KernelLab v1.0 establishes the educational foundation of the platform.
+
 </p>
 
 <ul>
+
 <li>Fundamentals</li>
 <li>Scheduling</li>
 <li>Messaging</li>
 <li>Synchronization</li>
-<li>20 Studies</li>
+<li>20 Guided Studies</li>
 <li>Documentation Set</li>
 <li>Reference Guides</li>
 <li>KernelTrace Integration</li>
+
 </ul>
 
 </div>
 
 <div class="phase">
 
-<h2 class="future">Future Module: Services</h2>
+<h2 class="future">Services</h2>
 
 <p>
-Service registration, discovery, routing and service workflows.
+
+Introduce service registration, discovery, routing and service workflows.
+
 </p>
 
 </div>
 
 <div class="phase">
 
-<h2 class="future">Future Module: Architecture</h2>
+<h2 class="future">Architecture</h2>
 
 <p>
-Kernel architectures, system organization and platform design.
+
+Explore kernel architecture, subsystem design and system organization.
+
 </p>
 
 </div>
 
 <div class="phase">
 
-<h2 class="future">Future Module: Diagnostics</h2>
+<h2 class="future">Diagnostics</h2>
 
 <p>
-Advanced trace analysis, troubleshooting and system investigation.
+
+Advanced troubleshooting, trace analysis and system investigation.
+
 </p>
 
 </div>
 
 <div class="phase">
 
-<h2 class="future">Future Module: Capstone Labs</h2>
+<h2 class="future">Capstone Labs</h2>
 
 <p>
-Integrated operating systems scenarios combining all curriculum concepts.
+
+Large integrated operating systems scenarios combining all curriculum concepts.
+
 </p>
 
 </div>
+
+</section>
+
+<section class="section">
+
+<div class="phase">
 
 <h2>Long-Term Vision</h2>
 
 <p>
 
-KernelLab aims to provide a complete trace-driven curriculum
-for learning operating systems through observation,
-analysis and experimentation.
+KernelLab aims to provide a complete trace-driven operating systems learning experience through source code, execution traces, guided studies and experimentation.
 
 </p>
 
 <p>
 
-<em>
-If you can explain the trace, you understand the system.
-</em>
+Students are encouraged not only to observe system behaviour, but to explain why the system behaves as it does.
 
 </p>
+
+</div>
+
+</section>
+
+<footer>
+
+KernelLab v1.0
+
+<br><br>
+
+<em>
+
+If you can explain the trace, you understand the system.
+
+</em>
+
+</footer>
 
 </body>
 
