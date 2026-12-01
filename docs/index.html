@@ -25,20 +25,20 @@ body{
 
 header{
     background:#000;
-    padding:20px 40px;
+    padding:20px;
 }
 
 nav{
     display:flex;
     justify-content:center;
     gap:30px;
+    flex-wrap:wrap;
 }
 
 nav a{
     color:white;
     text-decoration:none;
-    font-weight:600;
-    transition:0.3s;
+    font-weight:bold;
 }
 
 nav a:hover{
@@ -51,29 +51,29 @@ nav a:hover{
 }
 
 .hero img{
-    max-width:850px;
+    max-width:900px;
     width:95%;
     height:auto;
 }
 
 .subtitle{
-    margin-top:30px;
+    margin-top:20px;
     font-size:24px;
-    color:#cfcfcf;
+    color:#cccccc;
 }
 
 .quote{
     margin-top:25px;
     font-size:28px;
-    font-style:italic;
     color:#4DA3FF;
+    font-style:italic;
 }
 
 .button{
     display:inline-block;
     margin-top:40px;
     padding:15px 35px;
-    background:#1A73E8;
+    background:#4DA3FF;
     color:white;
     text-decoration:none;
     border-radius:6px;
@@ -81,40 +81,37 @@ nav a:hover{
 }
 
 .button:hover{
-    background:#4DA3FF;
+    background:#2e8cff;
 }
 
 .section{
     max-width:1200px;
     margin:auto;
-    padding:70px 30px;
+    padding:60px 30px;
 }
 
 .section h2{
     color:#4DA3FF;
-    margin-bottom:25px;
+    margin-bottom:20px;
     text-align:center;
 }
 
 .section p{
     text-align:center;
-    max-width:900px;
-    margin:auto;
 }
 
 .grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:25px;
-    margin-top:35px;
+    margin-top:30px;
 }
 
 .card{
     background:#1A1A1A;
-    padding:25px;
     border-radius:10px;
+    padding:25px;
     text-align:center;
-    border:1px solid #222;
 }
 
 .card h3{
@@ -122,24 +119,12 @@ nav a:hover{
     margin-bottom:10px;
 }
 
-.learning{
-    text-align:center;
-    font-size:22px;
-    color:#d0d0d0;
-}
-
-.learning span{
-    color:#4DA3FF;
-    display:block;
-    margin:8px 0;
-}
-
 footer{
     background:#000;
     text-align:center;
     padding:40px;
-    margin-top:60px;
-    color:#999;
+    margin-top:40px;
+    color:#888;
 }
 
 footer em{
@@ -158,7 +143,7 @@ footer em{
 
 <a href="index.html">Home</a>
 
-<a href="about.html">About</a>   
+<a href="about.html">About</a>
 
 <a href="curriculum.html">Curriculum</a>
 
@@ -175,9 +160,7 @@ footer em{
 <section class="hero">
 
 <img src="images/kernelab-logo.png"
-     alt="KernelLab Logo"
-     width="800"
-     style="border:4px solid red;">
+     alt="KernelLab Logo">
 
 <p class="subtitle">
 Trace-Driven Operating Systems Education Platform
@@ -198,42 +181,59 @@ Explore Curriculum
 <h2>What is KernelLab?</h2>
 
 <p>
-KernelLab is an educational operating systems laboratory designed to
-teach operating system concepts through source code analysis,
+
+KernelLab is an educational operating systems laboratory that teaches
+operating system concepts through source code analysis,
 execution traces, guided studies, and practical experimentation.
-Students learn by observing system behaviour and explaining why it occurs.
+
 </p>
 
 </section>
 
 <section class="section">
 
-<h2>Version 1.0 Modules</h2>
+<h2>Current Curriculum</h2>
 
 <div class="grid">
 
 <div class="card">
+
 <h3>Fundamentals</h3>
-<p>Study01 - Study02</p>
+
+<p>Study01 – Study02</p>
+
 <p>What is a task?</p>
+
 </div>
 
 <div class="card">
+
 <h3>Scheduling</h3>
-<p>Study03 - Study08</p>
+
+<p>Study03 – Study08</p>
+
 <p>Which task runs next and why?</p>
+
 </div>
 
 <div class="card">
+
 <h3>Messaging</h3>
-<p>Study09 - Study12</p>
+
+<p>Study09 – Study12</p>
+
 <p>How do tasks communicate?</p>
+
 </div>
 
 <div class="card">
+
 <h3>Synchronization</h3>
-<p>Study13 - Study20</p>
+
+<p>Study13 – Study20</p>
+
 <p>How do tasks safely share resources?</p>
+
 </div>
 
 </div>
@@ -244,31 +244,27 @@ Students learn by observing system behaviour and explaining why it occurs.
 
 <h2>Learning Model</h2>
 
-<div class="learning">
+<p>
 
-<span>Observe</span>
-↓
-<span>Analyze</span>
-↓
-<span>Understand</span>
-↓
-<span>Improve</span>
+Observe<br>
+↓<br>
+Analyze<br>
+↓<br>
+Understand<br>
+↓<br>
+Improve
 
-</div>
+</p>
 
 </section>
 
 <section class="section">
 
-<h2>Current Release</h2>
+<h2>Version 1.0</h2>
 
 <p>
 
-KernelLab v1.0 includes:
-
-<br><br>
-
-20 Executable Studies<br>
+20 Studies<br>
 4 Curriculum Modules<br>
 Complete Documentation Set<br>
 Reference Guides<br>
@@ -281,15 +277,18 @@ KernelTrace Integration
 <footer>
 
 KernelLab v1.0<br>
-Operating Systems Laboratory
+Trace-Driven Operating Systems Education Platform
 
 <br><br>
 
 <em>
+
 If you can explain the trace, you understand the system.
+
 </em>
 
 </footer>
 
 </body>
+
 </html>
