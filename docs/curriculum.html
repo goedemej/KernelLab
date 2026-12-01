@@ -2,33 +2,106 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>KernelLab Curriculum</title>
 
 <style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
 body{
     background:#111;
     color:white;
     font-family:Segoe UI,Arial,sans-serif;
+    line-height:1.6;
+}
+
+header{
+    background:#000;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#4DA3FF;
+}
+
+.active{
+    color:#4DA3FF;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    color:#4DA3FF;
+    font-size:48px;
+}
+
+.subtitle{
+    color:#cccccc;
+    font-size:20px;
+    margin-top:15px;
+}
+
+.section{
     max-width:1200px;
     margin:auto;
-    padding:40px;
-}
-
-a{
-    color:#4DA3FF;
-}
-
-h1,h2{
-    color:#4DA3FF;
+    padding:40px 30px;
 }
 
 .module{
     background:#1A1A1A;
-    padding:20px;
-    margin-bottom:20px;
-    border-radius:8px;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+
+.module h2{
+    color:#4DA3FF;
+    margin-bottom:15px;
+}
+
+.module p{
+    margin-bottom:10px;
+}
+
+li{
+    margin-bottom:6px;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:40px;
+    margin-top:40px;
+    color:#888;
+}
+
+footer em{
+    color:#4DA3FF;
 }
 
 </style>
@@ -37,26 +110,59 @@ h1,h2{
 
 <body>
 
-<a href="index.html">← Home</a>
+<header>
 
-<h1>KernelLab Curriculum</h1>
+<nav>
 
-<p>
-KernelLab v1.0 consists of four curriculum modules and twenty studies.
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<span class="active">Curriculum</span>
+
+<a href="studies.html">Studies</a>
+
+<a href="documentation.html">Documentation</a>
+
+<a href="roadmap.html">Roadmap</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Curriculum</h1>
+
+<p class="subtitle">
+
+A trace-driven operating systems curriculum built around progressive discovery.
+
 </p>
 
+</section>
+
+<section class="section">
+
 <div class="module">
+
 <h2>Fundamentals</h2>
+
 <p><strong>Question:</strong> What is a task?</p>
+
 <ul>
 <li>Study01 - Basic Dispatch</li>
 <li>Study02 - Yield</li>
 </ul>
+
 </div>
 
 <div class="module">
+
 <h2>Scheduling</h2>
+
 <p><strong>Question:</strong> Which task runs next and why?</p>
+
 <ul>
 <li>Study03 - Priority Scheduling</li>
 <li>Study04 - Preemption</li>
@@ -65,22 +171,30 @@ KernelLab v1.0 consists of four curriculum modules and twenty studies.
 <li>Study07 - Blocking</li>
 <li>Study08 - State Transitions</li>
 </ul>
+
 </div>
 
 <div class="module">
+
 <h2>Messaging</h2>
+
 <p><strong>Question:</strong> How do tasks communicate?</p>
+
 <ul>
 <li>Study09 - Request/Reply Messaging</li>
-<li>Study10 - Multiple Request/Reply</li>
+<li>Study10 - Multiple Request/Reply Messaging</li>
 <li>Study11 - Multiple Clients</li>
 <li>Study12 - Producer/Consumer Queue</li>
 </ul>
+
 </div>
 
 <div class="module">
+
 <h2>Synchronization</h2>
+
 <p><strong>Question:</strong> How do tasks safely share resources?</p>
+
 <ul>
 <li>Study13 - Semaphore</li>
 <li>Study14 - Binary Semaphore</li>
@@ -91,16 +205,81 @@ KernelLab v1.0 consists of four curriculum modules and twenty studies.
 <li>Study19 - Resource Allocation</li>
 <li>Study20 - Producer/Consumer with Semaphore</li>
 </ul>
+
 </div>
 
-<h2>Future Modules</h2>
+</section>
+
+<section class="section">
+
+<div class="module">
+
+<h2>Learning Progression</h2>
+
+<p>
+
+Fundamentals establish task execution.
+
+</p>
+
+<p>
+
+Scheduling explains execution decisions.
+
+</p>
+
+<p>
+
+Messaging introduces communication between tasks.
+
+</p>
+
+<p>
+
+Synchronization introduces safe resource sharing and coordination.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="module">
+
+<h2>Future Curriculum</h2>
 
 <ul>
+
 <li>Services</li>
+
 <li>Architecture</li>
+
 <li>Diagnostics</li>
+
 <li>Capstone Labs</li>
+
 </ul>
 
+</div>
+
+</section>
+
+<footer>
+
+KernelLab v1.0
+
+<br><br>
+
+<em>
+
+If you can explain the trace, you understand the system.
+
+</em>
+
+</footer>
+
 </body>
+
 </html>
